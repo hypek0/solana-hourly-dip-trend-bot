@@ -1,4 +1,4 @@
-# Dip-within-trend hourly Solana paper bot: long-only, deterministic, 24% targets.
+# Paper-only strategy: simulate trades from market signals without placing orders.
 #!/usr/bin/env python3
 """Deterministic hourly Solana paper-trading strategy for bars-replay/v1."""
 
